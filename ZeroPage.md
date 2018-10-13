@@ -84,8 +84,8 @@
 
 # Utility methods
 
-> **log**(...) / **warn**(...) / **error**(...)
-> 
+**log**(...) / **warn**(...) / **error**(...)
+
 > Shows an *info*/*error* notification, logging all the arguments you pass like this:
 > 
 > - `string` -> `string`
