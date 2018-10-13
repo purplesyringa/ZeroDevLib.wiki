@@ -1,6 +1,6 @@
-*ZeroFS* **constructor**(*ZeroPage* page)
+*ZeroFS* **constructor**(*[[ZeroPage]]* page)
 
-> Creates a new **ZeroFS** instance from ZeroPage object.
+> Creates a new **ZeroFS** instance from [[ZeroPage]] object.
 
 
 # File read/write
