@@ -1,6 +1,6 @@
 *ZeroPage* **constructor**(*[[ZeroFrame]]* frame)
 
-> Creates a new **ZeroPage** instance from ZeroFrame object.
+> Creates a new **ZeroPage** instance from [[ZeroFrame]] object.
 
 
 # Main functionality
