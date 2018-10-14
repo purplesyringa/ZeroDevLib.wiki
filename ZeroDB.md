@@ -5,11 +5,11 @@
 
 # Simple queries
 
-*Promise<Array>* **query**(*String* query, *Object* placeholders=`{}`)
+*Promise\<Array>* **query**(*String* query, *Object* placeholders=`{}`)
 
 > Returns the result of the query specified by `query`.
 
-*Promise<Object>* **insertRow**(*String* dataFile, *String* contentFile, *String* table, *Object* row, *Object{source, column}* autoIncrement=`null`, *String* privatekey=`null`)
+*Promise\<Object>* **insertRow**(*String* dataFile, *String* contentFile, *String* table, *Object* row, *Object{source, column}* autoIncrement=`null`, *String* privatekey=`null`)
 
 > Reads `dataFile` file as JSON object (let's call it `data`). Adds `row` element to `data[table]` array, like `data[table].push(row)`. Then the file is written, signed and published (with `privatekey` specifing with what key to sign. The default `null` value means "guess").
 >
