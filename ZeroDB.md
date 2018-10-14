@@ -7,7 +7,7 @@
 
 *Promise<Array>* **query**(*String* query, *Object* placeholders=`{}`)
 
-> Returns the result of the query specified by `query`.d
+> Returns the result of the query specified by `query`.
 
 *Promise<Object>* **insertRow**(*String* dataFile, *String* contentFile, *String* table, *Object* row, *Object{source, column}* autoIncrement=`null`, *String* privatekey=`null`)
 
