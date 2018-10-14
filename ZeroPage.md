@@ -9,23 +9,23 @@
 
 > Wraps **ZeroFrame**.cmd with a promise. **Always resolves, unlike ZeroFrame.cmdp which rejects in case the result contains `error` property.**
 
-*Promise<String>* **sign**(*String* file=`"content.json"`)
+*Promise\<String>* **sign**(*String* file=`"content.json"`)
 
 > Signs the file you passed. If the signing was correct, returns `file`. If something went wrong, the error object is rejected.
 
-*Promise<String>* **publish**(*String* file=`"content.json"`)
+*Promise\<String>* **publish**(*String* file=`"content.json"`)
 
 > Signs and publishes the file you passed. If both signing and publishing were correct, returns `file`. If something went wrong, the error object is rejected.
 
-*Promise<Object>* **getSiteInfo**()
+*Promise\<Object>* **getSiteInfo**()
 
 > Same as `cmd("siteInfo")`.
 
-*Promise<String>* **getUser**()
+*Promise\<String>* **getUser**()
 
 > Returns `auth_address` of current user. Same as `cmd("siteInfo").auth_address`.
 
-*Promise<Boolean>* **isSignable**(*String* file)
+*Promise\<Boolean>* **isSignable**(*String* file)
 
 > Returns whether current user can sign the file. Always returns `true` for site owner, otherwise checks *fileRules*.
 
@@ -51,7 +51,7 @@
 
 # Alerts
 
-*Promise<String>* **prompt**(*String* message, *String* type=`"text"`)
+*Promise\<String>* **prompt**(*String* message, *String* type=`"text"`)
 
 > Asks the user to input something. `type` can be `"text"` (default) or `"password"`. Returns the value.
 
@@ -59,7 +59,7 @@
 
 > Alerts a message via *info* notification.
 
-*Promise<Number>* **confirm**(*String* message, *String* button=`"ok"`)
+*Promise\<Number>* **confirm**(*String* message, *String* button=`"ok"`)
 
 > Asks the user to confirm the action. Returns in case user clicks the button, doesn't resolve in case the user dismisses the notification.
 
