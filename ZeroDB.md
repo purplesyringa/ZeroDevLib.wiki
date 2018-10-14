@@ -36,7 +36,7 @@
 
 > Reads `dataFile` as JSON object (let's call it `data`). Sets its `key` property to `value`, like `data[key] = value`. The file is signed, published, etc., just like in **insertRow**.
 
-*Promise<Number>* **getJsonID**(*String* path, *Number* version)
+*Promise\<Number>* **getJsonID**(*String* path, *Number* version)
 
 > Checks `json` table for the ID for file `path`. The `version` property should match the version in `dbschema.json`. `path` must be relative to `dirname(db_path)`.
 >
