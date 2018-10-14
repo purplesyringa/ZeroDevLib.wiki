@@ -11,9 +11,9 @@
 
 *Promise<String|Uint8Array>* **peekFile**(*String* file, *Number* offset, *Number* length, *"arraybuffer"|Boolean* bytes)
 
-*Promise<Boolean>* **fileExists**(*String* file)
+*Promise\<Boolean>* **fileExists**(*String* file)
 
-*Promise<Array<String>>* **readDirectory**(*String* dir, *Boolean* recursive=`false`)
+*Promise<Array\<String>>* **readDirectory**(*String* dir, *Boolean* recursive=`false`)
 
 *Promise<"file"|"dir">* **getType**(*String* file)
 
