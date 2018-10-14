@@ -21,18 +21,18 @@
 >
 > The return value is `row`, with the auto-incremented column included.
 
-**changeRow**(*String* dataFile, *String* contentFile, *String* table, *Object* f(*Object* row), *String* privatekey=`null`)
+*Promise* **changeRow**(*String* dataFile, *String* contentFile, *String* table, *Object* f(*Object* row), *String* privatekey=`null`)
 
 > Reads `dataFile` file as JSON object, and filters its `table` property (treating it as array) with `f` function. The function is passed the row. The returned value is saved to the file. The file is signed, published, etc., just like in **insertRow**.
 
-**removeRow**(*String* dataFile, *String* contentFile, *String* table, *Boolean* f(*Object* row), *String* privatekey=`null`)
+*Promise* **removeRow**(*String* dataFile, *String* contentFile, *String* table, *Boolean* f(*Object* row), *String* privatekey=`null`)
 
 > Reads `dataFile` file as JSON object, and filters its `table` property (treating it as array) with `f` function. The function is passed the row. If the returned value is `true`, the row is removed. If it's `false`, the row is skipped. The file is signed, published, etc., just like in **insertRow**.
 
 
 # Other
 
-**changePair**(*String* dataFile, *String* contentFile, *String* table, *String* key, *Object* value, *String* privatekey=`null`)
+*Promise* **changePair**(*String* dataFile, *String* contentFile, *String* table, *String* key, *Object* value, *String* privatekey=`null`)
 
 > Reads `dataFile` as JSON object (let's call it `data`). Sets its `key` property to `value`, like `data[key] = value`. The file is signed, published, etc., just like in **insertRow**.
 
